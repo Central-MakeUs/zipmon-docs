@@ -11,7 +11,7 @@
 - 세 레포는 git이 따로다. 코드 레포의 상태는 `git -C ../zipmon-client status`처럼 확인한다.
 - 옆 폴더가 없으면 코드를 추측하지 말고, 레포를 받아야 한다고 알린다.
 
-- 이 레포는 각자 `feature/닉네임` 브랜치에서 작업하고 `develop`에 합친다. PR은 이슈를 해결한 작업만 올리고, 나머지는 PR 없이 합친다. (`conventions/pr.md`) `main`과 `develop`에서 직접 작업하지 않는다.
+- 이 레포는 각자 `feature/닉네임` 브랜치에서 작업하고 `develop`에 합친다. PR은 `zipmon-client`만 올리고, 이 레포와 `zipmon-server`는 PR 없이 합친다. (`conventions/pr.md`) `main`과 `develop`에서 직접 작업하지 않는다.
 
 ## 문서
 

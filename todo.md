@@ -22,7 +22,7 @@
 ## FE · BE
 
 - [ ] `conventions/`의 커밋 · PR · 코드 규칙 확정하기
-- [ ] 세 레포의 `main`에 보호 규칙을 켤지 정하기 (`develop`은 PR 없이도 합치므로 PR 필수를 켜지 않아요)
+- [ ] 세 레포의 `main`에 보호 규칙을 켤지 정하기 (`zipmon-client`의 `develop`은 PR 필수를 켜도 되고, 문서와 BE 레포는 PR 없이 합치므로 켜지 않아요)
 - [x] FE 포매터와 린터 설정하기
 - [ ] BE 스택이 정해지면 포매터와 린터 설정하기
 - [ ] `zipmon-client` 브랜치 방식 확정하기, `zipmon-server` 방식 정하기

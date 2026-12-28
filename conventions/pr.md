@@ -1,21 +1,22 @@
 # 브랜치 · PR 규칙
 
 > **초안** · 다 같이 확인하고 확정해요.
-> 브랜치 방식은 레포에 따라 달라요. PR 쓰기와 리뷰하기는 세 레포에 똑같이 적용해요.
+> 브랜치 방식은 레포에 따라 달라요. PR 쓰기와 리뷰하기는 `zipmon-client`에만 적용해요.
 
 PR(Pull Request)은 "내가 바꾼 내용을 합쳐도 될지 봐 주세요"라는 요청이에요.
-작업은 브랜치(복사본)에서 하고 `develop`에 합쳐요.
+작업은 브랜치(복사본)에서 하고 합쳐요.
 
 ## PR은 언제 올리나요
 
-**GitHub 이슈를 해결한 작업만 PR을 올려요.** 나머지는 PR 없이 바로 `develop`에 합쳐요.
+**FE 코드만 PR을 올려요.** 문서와 BE 코드는 PR 없이 합쳐요.
 
-| 작업 | 합치는 방법 |
+| 레포 | 합치는 방법 |
 |---|---|
-| 이슈를 해결함 | PR을 올리고 리뷰를 받아 합쳐요 |
-| 그 밖의 작업 | PR 없이 `develop`에 합쳐요 |
+| `zipmon-client` (FE) | 모든 작업을 PR로 올리고 리뷰를 받아 `develop`에 합쳐요 |
+| `zipmon-server` (BE) | PR 없이 합쳐요. 브랜치 방식은 BE가 정해요 |
+| `zipmon-docs` (문서) | PR 없이 `develop`에 합쳐요 |
 
-PR 없이 합치는 방법이에요. `/pr`을 쓰면 확인을 받고 대신 해 줘요.
+`zipmon-docs`에서 PR 없이 합치는 방법이에요. `/pr`을 쓰면 확인을 받고 대신 해 줘요.
 
 ```bash
 git fetch
@@ -24,7 +25,6 @@ git push origin HEAD
 git push origin HEAD:develop
 ```
 
-- 코드 레포는 합치기 전에 테스트와 린트를 통과해야 해요.
 - 마지막 명령이 거절되면 그사이 다른 사람이 합친 거예요. 처음부터 다시 해요. 강제로 푸시하지 않아요.
 - `main`에는 바로 푸시하지 않아요.
 
@@ -57,8 +57,7 @@ git fetch
 git merge origin/develop
 ```
 
-이슈를 해결했으면 PR을 `feature/닉네임` → `develop`으로 올리고 **Create a merge commit**으로 합쳐요. 브랜치는 계속 쓰니까 지우지 않아요.
-Squash로 합치면 다음 PR에서 이미 합친 내용이 다시 나오거나 충돌할 수 있어요.
+합친 뒤에도 브랜치는 계속 쓰니까 지우지 않아요.
 
 `develop`을 언제 `main`에 합칠지는 미정이에요.
 
@@ -75,11 +74,10 @@ Squash로 합치면 다음 PR에서 이미 합친 내용이 다시 나오거나 
 
 1. 최신 `develop`에서 브랜치를 만들어 작업해요.
 2. 작업 이유와 결정을 `docs/dev-log/`에 남겨요. (`/docs-update`) 작은 수정은 없어도 돼요.
-3. `develop`에 합쳐요. (`/pr`)
-   - 이슈를 해결한 작업: PR을 올려요. 다른 사람 1명 이상이 승인하면 올린 사람이 **Squash and merge**로 합쳐요. 커밋 여러 개가 `develop`에는 하나로 남아요.
-   - 그 밖의 작업: PR 없이 합쳐요.
-4. 합친 브랜치는 지워요.
-5. 배포할 때 `develop`을 `main`에 **Create a merge commit**으로 합쳐요.
+3. `develop`으로 PR을 올려요. (`/pr`)
+4. 다른 FE가 보고 승인해요.
+5. 올린 사람이 **Squash and merge**로 합치고 브랜치를 지워요. 커밋 여러 개가 `develop`에는 하나로 남아요.
+6. 배포할 때 `develop`을 `main`에 **Create a merge commit**으로 합쳐요.
 
 이슈가 없으면 브랜치 이름에서 번호를 빼요.
 
@@ -100,6 +98,8 @@ Squash로 합치면 다음 PR에서 이미 합친 내용이 다시 나오거나 
 
 Closes #이슈번호
 ```
+
+이슈가 없으면 `Closes` 줄을 빼요.
 
 `Closes`를 쓰면 기본 브랜치(지금은 `main`)에 합쳐질 때 이슈가 자동으로 닫혀요. `develop`에 합칠 때는 닫히지 않으니 직접 닫아요. 다른 레포의 이슈는 `Closes Central-MakeUs/zipmon-docs#12`처럼 쓰고, 일부만 끝났으면 `Refs`를 써요.
 
