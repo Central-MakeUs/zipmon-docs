@@ -11,7 +11,7 @@
 - 세 레포는 git이 따로다. 코드 레포의 상태는 `git -C ../zipmon-client status`처럼 확인한다.
 - 옆 폴더가 없으면 코드를 추측하지 말고, 레포를 받아야 한다고 알린다.
 
-- 이 레포는 각자 `feature/닉네임` 브랜치에서 작업하고 PR로 `develop`에 합친다. `main`과 `develop`에서 직접 작업하지 않는다.
+- 이 레포는 각자 `feature/닉네임` 브랜치에서 작업하고 `develop`에 합친다. PR은 이슈를 해결한 작업만 올리고, 나머지는 PR 없이 합친다. (`conventions/pr.md`) `main`과 `develop`에서 직접 작업하지 않는다.
 
 ## 문서
 
@@ -20,17 +20,17 @@
 - `prd.md`: 기능과 범위의 기준 (담당 PM)
 - `designsystem.md`: 화면과 3D 에셋의 기준 (담당 디자이너)
 - `conventions/`: `commit.md` 커밋, `pr.md` 브랜치·PR·리뷰, `code.md` 코드 규칙 (담당 개발자). 코드를 쓰거나 리뷰하기 전에 `code.md`를 읽는다.
-- `docs/issues/`, `docs/proposals/`, `docs/worklog/`, `todo.md`: 모두가 쓰는 기록
+- `docs/issues/`, `docs/worklog/`, `todo.md`: 모두가 쓰는 기록
 
 ## 규칙
 
 - 이 레포의 구조와 규칙은 팀 회의 전 초안이다. 지금은 이대로 따르되 확정된 것으로 말하지 않는다. 팀이 다르게 정했다고 하면 관련 문서와 스킬을 함께 고친다.
-- 할 일과 버그는 GitHub 이슈로 관리한다. `docs/issues/`에는 해결한 뒤에도 다시 볼 만한 원인과 해결 방법만 남긴다.
+- 할 일과 버그는 GitHub 이슈로 관리한다. `docs/issues/`에는 팀이 같이 정할 일과 제안, 해결한 뒤에도 다시 볼 만한 원인과 해결 방법만 남긴다.
 - 두 직군 이상이 같이 보는 문서는 이 레포에 둔다. FE만 보는 문서(아키텍처, 폴더 구조, 상태 관리 등)는 `../zipmon-client/docs/`에 둔다. BE만 보는 문서(DB 구조, 쿼리 등)는 `../zipmon-server`에서 BE가 관리한다.
 - 같은 내용을 양쪽에 복사하지 않고 링크한다. 코드를 다룰 때는 그 레포의 문서도 읽는다.
 - 담당자가 있는 문서는 사용자가 고쳐 달라고 할 때만 고친다. 코드와 문서가 다르면 어느 쪽이 맞는지 정하지 말고 차이를 알린다.
 - "미정"이나 "초안"으로 적힌 내용은 결정된 것처럼 쓰지 않는다.
 - 진행 상황을 물으면 `todo.md`와 최근 `docs/worklog/`뿐 아니라 실제 코드와 커밋도 확인하고, 서로 다르면 알린다.
 - 작업별 이유와 결정은 코드 레포의 `docs/dev-log/`에, 여러 직군이 볼 진행 상황과 막힌 것은 이 레포의 `docs/worklog/`에 쓴다.
-- 기록은 각 폴더의 `_template.md` 형식으로 새 파일에 쓴다. 파일 이름은 `YYYY-MM-DD-이름.md`(worklog) 또는 `YYYY-MM-DD-주제.md`(issues, proposals).
+- 기록은 각 폴더의 `_template.md` 형식으로 새 파일에 쓴다. 파일 이름은 `YYYY-MM-DD-이름.md`(worklog) 또는 `YYYY-MM-DD-주제.md`(issues).
 - 이 레포는 전체 공개다. 비밀번호, 키, 개인정보, 실제 사용자 데이터를 적지 않는다.

@@ -21,7 +21,7 @@ git push -u origin feature/닉네임
 claude
 ```
 
-작업은 자기 닉네임 브랜치에서 하고, 공통으로 보낼 때 PR로 `develop`에 합쳐요. 자세한 내용은 [브랜치와 PR 규칙](conventions/pr.md)에 있어요.
+작업은 자기 닉네임 브랜치에서 하고, 공통으로 보낼 때 `develop`에 합쳐요. PR은 이슈를 해결했을 때만 올려요. 자세한 내용은 [브랜치와 PR 규칙](conventions/pr.md)에 있어요.
 
 `zipmon-client`, `zipmon-server`는 옆 폴더로 가는 바로가기(심볼릭 링크)예요. 코드는 원래 레포에 있고, 커밋도 원래 레포에서 해요.
 윈도우에서는 바로가기가 텍스트 파일로 보일 수 있어요. Claude Code는 옆 폴더를 직접 읽도록 설정해 두었으니 그대로 써도 돼요.
@@ -38,12 +38,11 @@ claude
 | [prd.md](prd.md) | 무엇을, 왜 만드는지 | PM |
 | [designsystem.md](designsystem.md) | 색, 글꼴, 3D 에셋 규칙 | 디자이너 |
 | [conventions/](conventions/) | [커밋](conventions/commit.md) · [브랜치와 PR](conventions/pr.md) · [공통 코드와 API](conventions/code.md) 규칙 | 개발자 |
-| [docs/issues/](docs/issues/) | 나중에 다시 볼 문제와 해결 기록 (할 일과 버그는 GitHub 이슈) | 모두 |
-| [docs/proposals/](docs/proposals/) | 회의에 올릴 제안 | 모두 |
+| [docs/issues/](docs/issues/) | 같이 정할 일과 제안, 나중에 다시 볼 문제와 해결 기록 (할 일과 버그는 GitHub 이슈) | 모두 |
 | [docs/worklog/](docs/worklog/) | 오늘 어디까지 했는지 | 모두 |
 | [todo.md](todo.md) | 앞으로 할 일 | 모두 |
 
-`docs/issues/`, `docs/proposals/`, `docs/worklog/`는 폴더 안의 `_template.md`를 복사해서 써요.
+`docs/issues/`, `docs/worklog/`는 폴더 안의 `_template.md`를 복사해서 써요.
 
 ## 이렇게 물어봐요
 
@@ -58,10 +57,10 @@ claude
 | 입력 | 하는 일 |
 |---|---|
 | `/issue 몬스터를 눌러도 줌인이 안 돼` | 알맞은 레포에 GitHub 이슈를 만들어요 |
-| `/docs-update` | PR 전에 작업 이유는 코드 레포의 `docs/dev-log/`에, 팀에 공유할 진행 상황, 이슈, 제안은 `docs/`에 정리해요 |
+| `/docs-update` | 합치기 전에 작업 이유는 코드 레포의 `docs/dev-log/`에, 팀에 공유할 진행 상황과 이슈는 `docs/`에 정리해요 |
 | `/commit-msg` | 팀 규칙에 맞는 커밋 메시지를 써요 |
-| `/pr` | 브랜치, 커밋, 푸시, PR까지 한 번에 해요 |
+| `/pr` | 커밋하고 푸시해요. 이슈를 해결한 작업이면 PR을 올리고, 아니면 PR 없이 `develop`에 합쳐요 |
 
 `/issue`와 `/pr`은 [GitHub CLI](https://cli.github.com)를 설치하고 `gh auth login`을 한 번 해 두어야 해요.
 
-이 방식도 정답은 아니에요. 불편한 점은 `docs/proposals/`에 남겨서 같이 고쳐요.
+이 방식도 정답은 아니에요. 불편한 점은 `docs/issues/`에 남겨서 같이 고쳐요.
