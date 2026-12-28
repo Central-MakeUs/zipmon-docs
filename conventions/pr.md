@@ -40,23 +40,30 @@ Squash로 합치면 다음 PR에서 이미 합친 내용이 다시 나오거나 
 
 `develop`을 언제 `main`에 합칠지는 미정이에요.
 
-## zipmon-client · zipmon-server: 이슈별 브랜치 (미정)
+## zipmon-client: 작업별 브랜치 (초안)
 
-아직 팀에서 정하지 않았어요. 아래는 제안이에요. (GitHub Flow)
+사람이 아니라 **작업마다** 브랜치를 만들고, 합치면 지워요.
+
+- `main`: 배포하는 코드
+- `develop`: 다음 배포를 준비하며 작업을 모으는 곳
+- `feature/작업이름`: 기능 하나. 예: `feature/boilerplate`, `feature/12-monster-zoom`
+- `fix/작업이름`: 버그 하나. 예: `fix/15-timer-stop`
+
+`zipmon-server`의 방식은 BE가 정해요.
 
 1. 이슈를 만들어요. (`/issue`) 오타 수정처럼 작은 일은 없어도 돼요.
-2. 최신 `main`에서 브랜치를 만들어 작업해요.
-3. PR을 올려요. (`/pr`)
-4. 다른 사람 1명 이상이 보고 승인해요.
-5. 올린 사람이 **Squash and merge**로 합치고 브랜치를 지워요. 커밋 여러 개가 `main`에는 하나로 남아요.
+2. 최신 `develop`에서 브랜치를 만들어 작업해요.
+3. 작업 이유와 결정을 `docs/dev-log/`에 남겨요. (`/docs-update`) 작은 수정은 없어도 돼요.
+4. `develop`으로 PR을 올려요. (`/pr`)
+5. 다른 사람 1명 이상이 보고 승인해요.
+6. 올린 사람이 **Squash and merge**로 합치고 브랜치를 지워요. 커밋 여러 개가 `develop`에는 하나로 남아요.
+7. 배포할 때 `develop`을 `main`에 **Create a merge commit**으로 합쳐요.
 
-브랜치 이름은 `종류/이슈번호-짧은-영문`. 종류는 [커밋 규칙](commit.md)과 같고, 이슈가 없으면 번호를 빼요.
-
-예: `feat/12-monster-zoom`, `fix/15-timer-stop`, `docs/release-scope`
+이슈가 없으면 번호를 빼요.
 
 ## PR 쓰기
 
-- 제목은 커밋 규칙과 같은 형식이에요. Squash로 합치면 이 제목이 `main`의 커밋 제목이 돼요. (커밋이 하나뿐이면 그 커밋의 제목이 쓰여요)
+- 제목은 커밋 규칙과 같은 형식이에요. Squash로 합치면 이 제목이 `develop`의 커밋 제목이 돼요. (커밋이 하나뿐이면 그 커밋의 제목이 쓰여요)
 - PR 하나에는 한 가지 일만 담아요. 바뀐 코드가 300줄을 넘으면 나눌 수 있는지 봐요.
 - 화면이 바뀌면 스크린샷이나 영상을 붙여요.
 - 아직 작업 중이면 Draft PR로 올려요.
