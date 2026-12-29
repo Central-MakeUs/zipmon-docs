@@ -7,7 +7,8 @@
 - [ ] 문서 담당자의 GitHub 아이디를 `.github/CODEOWNERS`에 채우기
 - [ ] 레포를 계속 전체 공개로 둘지 정하기
 - [ ] 닉네임 브랜치 철자 각자 확인하기 (`conventions/pr.md`)
-- [ ] `develop`을 언제 `main`에 합칠지, 기본 브랜치를 `develop`으로 바꿀지 정하기
+- [x] 문서와 FE 레포의 기본 브랜치를 `develop`으로 바꾸기
+- [ ] `develop`을 언제 `main`에 합칠지 정하기
 - [ ] 다 같이 30분 써 보기
 
 ## PM

@@ -101,7 +101,7 @@ Closes #이슈번호
 
 이슈가 없으면 `Closes` 줄을 빼요.
 
-`Closes`를 쓰면 기본 브랜치(지금은 `main`)에 합쳐질 때 이슈가 자동으로 닫혀요. `develop`에 합칠 때는 닫히지 않으니 직접 닫아요. 다른 레포의 이슈는 `Closes Central-MakeUs/zipmon-docs#12`처럼 쓰고, 일부만 끝났으면 `Refs`를 써요.
+`Closes`를 쓰면 PR이 기본 브랜치인 `develop`에 합쳐질 때 이슈가 자동으로 닫혀요. 다른 레포의 이슈는 `Closes Central-MakeUs/zipmon-docs#12`처럼 쓰고, 일부만 끝났으면 `Refs`를 써요.
 
 ## 리뷰하기
 
