@@ -38,6 +38,8 @@ claude
 | 문서 | 내용 | 쓰는 사람 |
 |---|---|---|
 | [prd.md](prd.md) | 무엇을, 왜 만드는지 | PM |
+| [requirements.md](requirements.md) | 요구사항 번호별 동작과 확인 기준 | PM |
+| [prototype/zipmon-app.html](prototype/zipmon-app.html) | 눌러 볼 수 있는 화면 시안 (내려받아 브라우저로 열기). 2차 기능도 들어 있고, 깨어나는 규칙은 requirements.md가 기준 | PM |
 | [designsystem.md](designsystem.md) | 색, 글꼴, 3D 에셋 규칙 | 디자이너 |
 | [conventions/](conventions/) | [커밋](conventions/commit.md) · [브랜치와 PR](conventions/pr.md) · [공통 코드와 API](conventions/code.md) 규칙 | 개발자 |
 | [docs/issues/](docs/issues/) | 같이 정할 일과 제안, 나중에 다시 볼 문제와 해결 기록 (할 일과 버그는 GitHub 이슈) | 모두 |
