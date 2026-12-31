@@ -5,6 +5,7 @@ description: 변경 내용을 커밋하고 푸시한다. FE 코드(zipmon-client
 
 1. 이 레포, `../zipmon-client`, `../zipmon-server`에서 `git -C <경로> status -sb`로 올릴 변경을 찾는다. 여러 레포면 레포별로 따로 한다. 이 브랜치에 열린 PR이 있으면 새로 만들지 않고 거기에 푸시한다.
 2. `conventions/pr.md`를 읽는다. 합칠 대상은 `zipmon-docs`와 `zipmon-client`는 `develop`, `zipmon-server`는 미정이니 묻는다. `git -C <경로> fetch` 뒤 `origin/<대상>`과의 차이와 커밋하지 않은 변경을 모두 읽는다. 이번 일과 무관한 파일은 빼고 알린다. 키나 개인정보가 보이면 멈추고 알린다.
+   `zipmon-docs`에서 `feature/andy`가 아닌데 `git diff --name-only origin/develop...HEAD -- prd.md requirements.md`나 `git status --short -- prd.md requirements.md`에 파일이 나오면 멈춘다. 두 문서는 PM만 고친다고 알리고, 그 변경을 빼기 전에는 합치지 않는다.
    `zipmon-client`는 **PR**, `zipmon-docs`와 `zipmon-server`는 **PR 없이 합치기**로 한다. 사용자가 방법을 말했으면 그대로 따른다.
    코드 레포면 `/docs-update`를 했는지 확인한다.
    - 개발 기록: `git -C <경로> diff --name-only origin/<대상>...HEAD -- docs/dev-log`와 `git -C <경로> status --short -uall -- docs/dev-log`에 이번 작업의 파일이 있는지 본다.

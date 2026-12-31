@@ -35,12 +35,14 @@ git push origin HEAD:develop
 | 브랜치 | 역할 |
 |---|---|
 | `feature/andy` | PM |
-| `feature/ssoya` | 디자이너 |
+| `feature/sy` | 디자이너 |
 | `feature/bello` | FE |
-| `feature/nuleong` | FE |
-| `feature/ck` | BE |
+| `feature/nuleong` (확인 필요) | FE |
+| `feature/ck` (확인 필요) | BE |
 
-닉네임 철자는 아직 본인 확인 전이에요.
+"확인 필요"는 아직 본인 확인 전이라 바뀔 수 있어요.
+
+`prd.md`와 `requirements.md`는 **PM만** `feature/andy`에서 고쳐요. 다른 사람은 고칠 점을 PM에게 말하거나 `docs/issues/`에 적어요.
 
 처음 한 번, 자기 브랜치를 만들어요.
 
